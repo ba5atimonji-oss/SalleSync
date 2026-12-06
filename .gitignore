@@ -1,0 +1,10 @@
+out/
+data/
+*.class
+sources.txt
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
